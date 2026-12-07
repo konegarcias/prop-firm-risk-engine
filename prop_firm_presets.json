@@ -1,0 +1,40 @@
+{
+  "presets": {
+    "fundednext_rapid_pro_25k": {
+      "initial_balance": 25000,
+      "profit_target": 1500,
+      "max_trailing_drawdown": 1000,
+      "drawdown_type": "EOD",
+      "eval_consistency_ratio": null,
+      "funded_consistency_ratio": 0.40,
+      "lock_offset": 100
+    },
+    "phidias_express_25k": {
+      "initial_balance": 25000,
+      "profit_target": 1500,
+      "max_trailing_drawdown": 500,
+      "drawdown_type": "STATIC",
+      "eval_consistency_ratio": null,
+      "funded_consistency_ratio": 0.30,
+      "lock_offset": 0
+    },
+    "lucid_pro_25k": {
+      "initial_balance": 25000,
+      "profit_target": 1500,
+      "max_trailing_drawdown": 1000,
+      "drawdown_type": "EOD",
+      "eval_consistency_ratio": 0.40,
+      "funded_consistency_ratio": 0.40,
+      "lock_offset": 100
+    },
+    "topstep_50k": {
+      "initial_balance": 50000,
+      "profit_target": 3000,
+      "max_trailing_drawdown": 2000,
+      "drawdown_type": "EOD",
+      "eval_consistency_ratio": 0.50,
+      "funded_consistency_ratio": null,
+      "lock_offset": 100
+    }
+  }
+}
